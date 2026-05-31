@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "TeachEye",
+    "slug": "teacheye-student",
+    "version": "2.0.0",
+    "orientation": "portrait",
+    "backgroundColor": "#0f172a",
+    "android": {
+      "package": "com.teacheye.student",
+      "permissions": [
+        "CAMERA",
+        "RECORD_AUDIO",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_WIFI_STATE",
+        "READ_EXTERNAL_STORAGE",
+        "FOREGROUND_SERVICE",
+        "FOREGROUND_SERVICE_MEDIA_PROJECTION"
+      ]
+    },
+    "plugins": [
+      ["expo-camera", {
+        "cameraPermission": "TeachEye needs camera for class monitoring."
+      }],
+      ["expo-location", {
+        "locationAlwaysAndWhenInUsePermission": "TeachEye needs location for attendance."
+      }],
+      "react-native-webrtc"
+    ],
+    "extra": {
+      "eas": { "projectId": "teacheye-student" }
+    }
+  }
+}
